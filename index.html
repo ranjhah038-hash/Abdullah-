@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Best Friend 💖</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+h1 {
+    color: #ff4b5c;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #ff4b5c;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    background: #ff1e3c;
+}
+.message {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>💖 Hey Friend 💖</h1>
+    <p>Enter your name:</p>
+    <input type="text" id="name" placeholder="Your Name" />
+    <br><br>
+    <button onclick="showMessage()">Click for Surprise 🎁</button>
+    <div class="message" id="msg"></div>
+</div>
+
+<script>
+function showMessage() {
+    let name = document.getElementById("name").value;
+    if(name === "") {
+        name = "My Friend";
+    }
+    document.getElementById("msg").innerHTML =
+    "Dear " + name + ", 💖<br><br>" +
+    "Tum meri life ke best friends me se ho 🤗<br>" +
+    "Tumhari friendship mere liye ek gift hai 🎁<br>" +
+    "Stay happy always 😊<br><br>" +
+    "<b>From Hassan 💙</b>";
+}
+</script>
+
+</body>
+</html>
